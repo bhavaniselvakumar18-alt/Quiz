@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhavani & Ramdev | Our Little Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="stars">✦　✧　✦　✧　✦</div>
+
+    <main class="container">
+
+        <section id="welcome" class="screen active">
+            <div class="welcome-art">🐼 💙 🐱</div>
+            <p class="small-heading">A LITTLE QUIZ MADE WITH LOVE</p>
+            <h1>BHAVANI <span>&</span> RAMDEV</h1>
+            <p class="description">
+                15 little questions, two hearts and one beautiful story.
+                Let's see your answers!
+            </p>
+            <button onclick="startQuiz()">Start Our Quiz 💙</button>
+        </section>
+
+        <section id="quiz" class="screen">
+            <div class="top-line">
+                <span id="questionNumber">QUESTION 1 / 15</span>
+                <span>💙 OUR LITTLE QUIZ</span>
+            </div>
+
+            <div class="progress">
+                <div id="progressBar"></div>
+            </div>
+
+            <div class="question-art" id="questionArt">💗</div>
+            <h2 id="questionText"></h2>
+
+            <div id="options" class="options"></div>
+
+            <div id="typingArea" class="typing-area hidden">
+                <p id="typingPrompt"></p>
+                <textarea id="typedAnswer" maxlength="1000"
+                    placeholder="Type your answer here..."></textarea>
+            </div>
+
+            <div class="navigation">
+                <button class="back-button" id="backButton"
+                    onclick="previousQuestion()">← Back</button>
+                <button id="nextButton" onclick="nextQuestion()">Next →</button>
+            </div>
+        </section>
+
+        <section id="result" class="screen">
+            <div class="result-art">🐼 💙 🐱</div>
+            <p class="small-heading">OUR LITTLE STORY</p>
+            <h1>BHAVANI <span>&</span> RAMDEV</h1>
+
+            <div id="specialQuote" class="special-quote"></div>
+
+            <h2 class="answer-heading">Your Answers 💌</h2>
+            <div id="answerReport"></div>
+
+            <div class="closing-quote">
+                "Whatever answers you choose, may we always understand
+                each other, never give up on us, and keep our bond strong."
+                <br><br>
+                <strong>Always choose kindness. Always choose understanding. 💙</strong>
+            </div>
+
+            <button onclick="restartQuiz()">Start Again ↻</button>
+        </section>
+
+    </main>
+
+    <footer>MADE WITH 💙 FOR RAMDEV</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
